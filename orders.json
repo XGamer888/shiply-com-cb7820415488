@@ -1,0 +1,47 @@
+{
+  "RL481528024463": {
+    "status": "Warten auf Zahlung",
+    "statusClass": "pending",
+    "sender": "Martin Hägele, Ellernring 42, 18209 Bad Doberan, Deutschland",
+    "receiver": "Christof Kofler, Hollenz Antratt 7, 39030 St. Jakob/Ahrntal, Italien",
+    "price": "8.365,00 €",
+    "description": "Hersteller: Kawasaki<br>Typ: Z1000SX<br>Fahrgestelnummer: JKAZXT00WWA020721<br>Erstzulassung: 14.03.2019<br>KM laut Vorbesitzer: 33.158 km<br>Leistung: 105 kW (143 PS)<br>Hubraum: 1.043 cm³<br>Farbe: Schwarz<br><br>Das Motorrad ist voll funktionsfähig, kein Umfaller oder Unfall.<br>Alle Papiere und Schlüssel sind im Lieferumfang enthalten.<br>Inklusive Kofferset mit Innentaschen und Navigationshalterung. Original-Endschalldämpfer ebenfalls vorhanden.",
+    "address": "Christof Kofler<br>Mühlwalderstr 2<br>39032 Mühlen in Taufers<br>Italien<br>Telefon: +39 3478202443",
+    "documents": [
+      {
+        "name": "Lieferschein",
+        "url": "docs/Lieferschein.pdf"
+      },
+      {
+        "name": "Kaufvertrag",
+        "url": "docs/Kaufvertrag.pdf"
+      },
+      {
+        "name": "Rechnung",
+        "url": "docs/Rechnung.pdf"
+      },
+      {
+        "name": "AGB",
+        "url": "docs/AGB.pdf"
+      }
+    ],
+    "orderDate": "14.12.2026",
+    "deliveryDate": "18.12.2026",
+    "pickup": {
+      "street": "",
+      "postal_code": "",
+      "city": "",
+      "country": "",
+      "lat": "",
+      "lng": ""
+    },
+    "delivery": {
+      "street": "",
+      "postal_code": "",
+      "city": "",
+      "country": "",
+      "lat": "",
+      "lng": ""
+    }
+  }
+}
